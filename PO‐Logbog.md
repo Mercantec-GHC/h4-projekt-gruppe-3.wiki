@@ -3,4 +3,5 @@
   - skal man kunne give en task der kan løses og give points til flere børn: ja
 
 7/8 udarbejded backlog.
-7/8 booket møde med kunden til fredag 9/8
+
+7/8 booket møde med kunden til fredag 9/8.
