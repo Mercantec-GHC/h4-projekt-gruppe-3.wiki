@@ -1,2 +1,5 @@
-06-08-24 - Kasper R.
-  - There haven't been any related actions for this day
+07-08-24 - Kasper R.
+  - No related actions today.
+
+08-08-24 - Kasper R.
+  - No related actions today.
