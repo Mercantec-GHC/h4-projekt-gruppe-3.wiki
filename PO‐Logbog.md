@@ -8,4 +8,4 @@
 
 8/8 ikke rigtig noget PO relateret
 
-9/8 havde mæde med kundegruppe med fremvisning at project pitch samt figma design
+9/8 havde mæde med kundegruppe med fremvisning at project pitch samt figma design og svar på spørgsmål under kundemøde
