@@ -5,3 +5,7 @@
 7/8 udarbejded backlog.
 
 7/8 booket møde med kunden til fredag 9/8.
+
+8/8 ikke rigtig noget PO relateret
+
+9/8 havde mæde med kundegruppe med fremvisning at project pitch samt figma design
