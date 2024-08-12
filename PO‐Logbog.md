@@ -9,3 +9,6 @@
 8/8 ikke rigtig noget PO relateret
 
 9/8 havde mæde med kundegruppe med fremvisning at project pitch samt figma design og svar på spørgsmål under kundemøde
+
+12/8 Kasper K.
+  - Der var ingen kontrakt i dag.
