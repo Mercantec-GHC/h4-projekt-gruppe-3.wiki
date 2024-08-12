@@ -9,3 +9,7 @@
 
 09-08-24 - Kasper K.
   - Nothing special happen.
+
+12-08-24 - Kasper R.
+  - Prepared tasks for current sprint.
+  - We completed 2 tasks today: setting up database and initial Laravel project.
