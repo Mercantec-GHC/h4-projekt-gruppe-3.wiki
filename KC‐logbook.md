@@ -9,3 +9,6 @@
     - Gruppen startede med at fremlægge projekt pitch, hvorefter de viste deres figma designs.
     - De snakkede om at finde nogle flere farver som passer sammen, med brandguideline farverne.
     - Vi snakkede også om at tilføje en "reklame" for at tilbyde gæster muligheden for at blive planlægger.
+
+12-08-24 - Jonas J.
+  * ikke noget KC relateret
