@@ -13,3 +13,10 @@
 12-08-24 - Kasper R.
   - Prepared tasks for current sprint.
   - We completed 2 tasks today: setting up database and initial Laravel project.
+
+13-08-24 - Kasper R.
+  - Started a meeting to assign tasks for today.
+  - Added tasks we hadn't thought about but needed to do:
+    - login controller.
+    - openapi/swagger documentation.
+    - auto deploy to server.
