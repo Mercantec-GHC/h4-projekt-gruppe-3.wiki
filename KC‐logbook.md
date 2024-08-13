@@ -11,4 +11,6 @@
     - Vi snakkede også om at tilføje en "reklame" for at tilbyde gæster muligheden for at blive planlægger.
 
 12-08-24 - Jonas J.
-  * ikke noget KC relateret
+  * No related actions today.
+13-08-24
+  * No related actions today.
