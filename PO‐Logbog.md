@@ -12,3 +12,6 @@
 
 12/8 Kasper K.
   - Der var ingen kontrakt i dag.
+
+13/8 Kasper K.
+  - Stadig ingen kontrakt.
