@@ -20,3 +20,6 @@
     - login controller.
     - openapi/swagger documentation.
     - auto deploy to server.
+
+14-08-24 - Kasper R.
+  - Started the day by hosting a meeting for planning the tasks for today.
