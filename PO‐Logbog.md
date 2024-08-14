@@ -15,3 +15,6 @@
 
 13/8 Kasper K.
   - Stadig ingen kontrakt.
+
+14/8 Kasper K.
+  - Ikke en pip fra dem :)
