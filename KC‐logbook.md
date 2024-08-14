@@ -17,4 +17,4 @@
   * No related actions today.
 
 14-08-24 - Jonas J.
-  * reprioritized tasks for today.
+  * No related actions today.
