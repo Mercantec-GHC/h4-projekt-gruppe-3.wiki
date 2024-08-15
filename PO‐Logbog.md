@@ -18,3 +18,6 @@
 
 14/8 Kasper K.
   - Ikke en pip fra dem :)
+
+15/8 Kasper K.
+  - Lavede en møde ved vores kunde.
