@@ -18,3 +18,6 @@
 
 14-08-24 - Jonas J.
   * No related actions today.
+
+15-08-24 - Jonas J.
+  * setup a meeting with out developer team(Gruppe 4) for tomorrow.
