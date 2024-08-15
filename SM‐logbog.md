@@ -23,3 +23,7 @@
 
 14-08-24 - Kasper R.
   - Started the day by hosting a meeting for planning the tasks for today.
+
+15-08-24 - Kasper R.
+  - planned the tasks for today.
+  - Scheduled retrospective meeting for tomorrow.
