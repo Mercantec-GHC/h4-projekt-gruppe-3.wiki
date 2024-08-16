@@ -21,3 +21,9 @@
 
 15-08-24 - Jonas J.
   * setup a meeting with out developer team(Gruppe 4) for tomorrow.
+
+16-08-24 - Jonas J.
+  * held a meeting with the developer team where they showed us what they had done and what their plan was for next week.
+    * they made the API's and showed us some of the security they have implemented.
+    * they have plans to make a functioning login through the app during next week 
+and will start with 1 user type that have access to both planing and atending
