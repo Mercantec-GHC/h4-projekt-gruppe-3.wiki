@@ -21,3 +21,8 @@
 
 15/8 Kasper K.
   - Lavede en møde ved vores kunde.
+
+16/8 Kasper K.
+  - Havde møde med kunderen
+    - De havde ikke noget problem med hvad vi har lavet.
+    - De vil gerne have en uml-diagram lavede til næste uge.
