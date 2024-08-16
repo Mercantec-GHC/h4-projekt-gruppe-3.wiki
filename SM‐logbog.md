@@ -27,3 +27,11 @@
 15-08-24 - Kasper R.
   - planned the tasks for today.
   - Scheduled retrospective meeting for tomorrow.
+
+16-08-24 - Kasper R.
+  - Started the day with a meeting regarding what we're doing today.
+  - Retrospective:
+    - It was difficult to have enough tasks as many tasks are depending on other tasks, so we couldn't split up the tasks and ended up doing them together.
+    - It was nice to have a small class meeting at the start of the day, and then have the rest of the day to plan for ourselfs, with clear goals for what was expected.
+  - Notes for next week:
+    - Split up the tasks that needs to be done, so that we can make multiple app pages at the same time, instead of doing all the tasks together.
