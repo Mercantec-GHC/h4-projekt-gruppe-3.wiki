@@ -27,3 +27,9 @@
     * they made the API's and showed us some of the security they have implemented.
     * they have plans to make a functioning login through the app during next week 
 and will start with 1 user type that have access to both planing and atending
+
+19-08-24 - Kasper K.
+  * Nothing happened related to be customer manager.
+
+20-08-24 - Kasper K.
+  * No contact from team 4 and i didn't need to contact them. 😄 
