@@ -35,3 +35,9 @@
     - It was nice to have a small class meeting at the start of the day, and then have the rest of the day to plan for ourselfs, with clear goals for what was expected.
   - Notes for next week:
     - Split up the tasks that needs to be done, so that we can make multiple app pages at the same time, instead of doing all the tasks together.
+
+19-08-24 - Jonas J.
+  * intet SM relateret.
+
+20-08-24 - Jonas J.
+  * intet SM relateret.
