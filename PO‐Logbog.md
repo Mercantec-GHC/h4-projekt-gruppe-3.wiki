@@ -26,3 +26,10 @@
   - Havde møde med kunderen
     - De havde ikke noget problem med hvad vi har lavet.
     - De vil gerne have en uml-diagram lavede til næste uge.
+
+19-08-24 - Kasper R.
+  - Ikke noget relevant
+
+20-08-24 - Kasper R.
+  - Ikke noget relevant fra vores kunde gruppe.
+  - Præsenteret dagens opgave på klassen.
