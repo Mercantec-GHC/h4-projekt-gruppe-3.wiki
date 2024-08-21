@@ -32,4 +32,7 @@ and will start with 1 user type that have access to both planing and atending
   * Nothing happened related to be customer manager.
 
 20-08-24 - Kasper K.
-  * No contact from team 4 and i didn't need to contact them. 😄 
+  * No contact from team 4 and i didn't need to contact them. 😄
+
+21-08-24 - Kasper K.
+  * Did not hear anything bad in our joint meeting.
