@@ -33,3 +33,8 @@
 20-08-24 - Kasper R.
   - Ikke noget relevant fra vores kunde gruppe.
   - Præsenteret dagens opgave på klassen.
+
+
+21-08-24 - Kasper R.
+  - Ikke noget relevant fra vores kunde gruppe.
+  - Præsenteret dagens opgave på klassen.
