@@ -35,4 +35,4 @@ and will start with 1 user type that have access to both planing and atending
   * No contact from team 4 and i didn't need to contact them. 😄
 
 21-08-24 - Kasper K.
-  * Did not hear anything bad in our joint meeting.
+  * No bad news means all is good and they know what to do.  
