@@ -38,3 +38,10 @@
 21-08-24 - Kasper R.
   - Ikke noget relevant fra vores kunde gruppe.
   - Præsenteret dagens opgave på klassen.
+
+22-08-24 - Kasper R.
+  - Udarbejdede initiele plan for næste uges arbejde.
+  - planlagde møde med kunde med følgende dagsorden:
+    - gennemgang af hvad vi har lavet denne uge, og om vi har noget målende for ugen.
+    - Derefter vil vi snakke om næste uges mål.
+    - Mulighed for at tage en gennemgang af current state på appen.
