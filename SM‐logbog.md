@@ -47,3 +47,17 @@
 
 22-08-24 - Jonas J.
   * intet SM relateret.
+
+23-08-24 - Jonas J.
+  * holdte retrospective scrum.
+    * vi opnåede vores mål for denne uge.
+      * login system.
+      * home page.
+      * edit/delete user profile.
+    * hvad gik godt.
+      * at løse opgaver samt få merged.
+      * kommunikation.
+    * hvad gik ikke så godt.
+      * at opdatere vores board med opgaver.
+    * hvad kan vi gøre bedre.
+      * vi skal være bedre til at planlægge.
