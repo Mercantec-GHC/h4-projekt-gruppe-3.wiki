@@ -45,3 +45,8 @@
     - gennemgang af hvad vi har lavet denne uge, og om vi har noget målende for ugen.
     - Derefter vil vi snakke om næste uges mål.
     - Mulighed for at tage en gennemgang af current state på appen.
+  - noter fra møde med kunde:
+    - Jeg gennemgik hvad vi havde lavet denne uge, samt snakkede om de mål vi havde snakket om til sidste møde.
+    - Vi snakkede også om planen for næste uge hvor den primære fokus er på at få tasks systemet til at virke på parent users.
+      - Kunden var lidt i tvivl om hvad vi mener med tasks, hvor jeg forklarede det som de opgaver forældre kan oprette til at børnene kan løse og få points for.
+    - Kunden synes ikke det var nødvendigt at få en ny gennemgang af appen, da den ikke havde nogle ændringer fra fremvisning d. 21-08-24 
