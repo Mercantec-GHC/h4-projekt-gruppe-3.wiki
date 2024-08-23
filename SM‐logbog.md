@@ -61,3 +61,4 @@
       * at opdatere vores board med opgaver.
     * hvad kan vi gøre bedre.
       * vi skal være bedre til at planlægge.
+  * planlage næste sprint.
