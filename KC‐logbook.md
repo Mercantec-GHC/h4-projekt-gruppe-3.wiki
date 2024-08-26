@@ -45,4 +45,7 @@ and will start with 1 user type that have access to both planing and atending
     * They changed our color theme a little bit.
     * They have made a login, update and delete user.
     * They coudn't show me it on a 'mobile' but plant to do that.
-    * They have made relative large changes to the login method in the figma. 
+    * They have made relative large changes to the login method in the figma.
+
+26-08-24 - Kasper R.
+  * The devs didn't request a meeting today.
