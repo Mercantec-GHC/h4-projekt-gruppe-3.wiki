@@ -40,7 +40,6 @@
 
 22-08-24 - Kasper R.
   - Ikke noget relevant fra vores kunde gruppe.
-  - Præsenteret dagens opgave på klassen.
 
 23-08-24 - Kasper R.
   - Udarbejdede initiele plan for næste uges arbejde.
