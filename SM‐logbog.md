@@ -62,3 +62,6 @@
     * hvad kan vi gøre bedre.
       * vi skal være bedre til at planlægge.
   * planlage næste sprint.
+
+24-08-24 - Kasper K.
+  * Holdte scrum planning
