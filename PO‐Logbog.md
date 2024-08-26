@@ -50,3 +50,6 @@
     - Vi snakkede også om planen for næste uge hvor den primære fokus er på at få tasks systemet til at virke på parent users.
       - Kunden var lidt i tvivl om hvad vi mener med tasks, hvor jeg forklarede det som de opgaver forældre kan oprette til at børnene kan løse og få points for.
     - Kunden synes ikke det var nødvendigt at få en ny gennemgang af appen, da den ikke havde nogle ændringer fra fremvisning d. 21-08-24 
+
+26-08-24 - Jonas J
+  - prioriteret tasks på sprintet
