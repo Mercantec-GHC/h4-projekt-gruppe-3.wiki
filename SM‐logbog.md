@@ -63,5 +63,8 @@
       * vi skal være bedre til at planlægge.
   * planlage næste sprint.
 
-24-08-24 - Kasper K.
+26-08-24 - Kasper K.
   * Holdte scrum planning
+
+27-08-24 - Kasper K.
+  * Inkaldte til daily scrum.
