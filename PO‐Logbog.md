@@ -55,3 +55,6 @@
 
 26-08-24 - Jonas J
   - prioriteret tasks på sprintet
+
+27-08-24 - Jonas J
+  - added a refactor navigation
