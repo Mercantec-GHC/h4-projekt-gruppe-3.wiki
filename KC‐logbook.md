@@ -49,3 +49,9 @@ and will start with 1 user type that have access to both planing and atending
 
 26-08-24 - Kasper R.
   * The devs didn't request a meeting today.
+
+27-08-24 - Kasper R.
+  * The devs didn't request a meeting today.
+
+28-08-24 - Kasper R.
+  * The devs didn't request a meeting today.
