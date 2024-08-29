@@ -68,3 +68,9 @@
 
 27-08-24 - Kasper K.
   * Inkaldte til daily scrum.
+
+28-08-24 - Kasper K.
+  * Holdte daily scrum.
+
+29-08-24 - Kasper K.
+  * Holdte daily scrum.
