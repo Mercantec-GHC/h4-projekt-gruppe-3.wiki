@@ -62,9 +62,9 @@
 28-08-24 - Jonas J
   - intet PO relateret.
 
-28-08-24 - Jonas J
+29-08-24 - Jonas J
   - planlage et møde med vores kunde gruppe.
 
-29-08-24 - Jonas J
+30-08-24 - Jonas J
   - holdte møde med kunde gruppe.
     - de ønsker at vi bruger deres farver noget mere men ellers syntes de det ser fint ud
