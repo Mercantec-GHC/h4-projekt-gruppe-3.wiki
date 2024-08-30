@@ -74,3 +74,14 @@
 
 29-08-24 - Kasper K.
   * Holdte daily scrum.
+
+30-08-04 - Kasper K.
+  * Retrospective scrum.
+    * Vi opnået vores mål med opgaver.
+    * Hvad gik godt:
+      * Vi er selv kørende.
+      * Række ud efter hjælp fra medarbejdere.
+    * Hvad gik ikke så godt:
+      * Vi kunne ikke få fokus tilbage efter at vi har været på skolen.
+    * Hvad kan vi gøre bedre:
+      * Prøve at få fysisk aktivitet online, men det er lidt uden for vores kontrol. 
