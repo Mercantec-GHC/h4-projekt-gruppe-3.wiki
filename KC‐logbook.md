@@ -55,3 +55,15 @@ and will start with 1 user type that have access to both planing and atending
 
 28-08-24 - Kasper R.
   * The devs didn't request a meeting today.
+
+29-08-24 - Kasper R.
+  * The devs didn't request a meeting today.
+
+30-08-24 - Kasper R.
+  * Had a meeting with devs:
+    - Kasper (PO for gruppe 4) startede med at præsentere deres login, som de siger at de funktionelt er ved at være færdige med.
+    - Der var nogle problemer med oprettelse af nye bruger.
+    - Silas arbejder med at opdatere design på login/auth siderne. (Det ser rigtig godt ud på login siden) 
+    - De har arbejdede med at implementere oprettelse af events, og planen for næste uge er at de vil forsætte med fokus på events.
+    - De har planer om næste uge at vise appen hvor at login, register, samt events hænger sammen.
+    - En af hoved punkterne for næste uges arbejde er at kunne uploade billeder til events.
