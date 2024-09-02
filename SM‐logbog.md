@@ -85,3 +85,9 @@
       * Vi kunne ikke få fokus tilbage efter at vi har været på skolen.
     * Hvad kan vi gøre bedre:
       * Prøve at få fysisk aktivitet online, men det er lidt uden for vores kontrol. 
+
+02-09-24 - Kasper R.
+  * Facilitated scrum planning meeting: 
+    * Discussed what the plan for this week is.
+    * Discussed tasks to remove any uncertainties for the tasks planned this week. 
+    * Assigned tasks for today.
