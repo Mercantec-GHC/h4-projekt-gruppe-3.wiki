@@ -68,3 +68,6 @@
 30-08-24 - Jonas J
   - holdte møde med kunde gruppe.
     - de ønsker at vi bruger deres farver noget mere men ellers syntes de det ser fint ud
+
+02-08-24 - Kasper K
+  - Holdte scrum måde og fik prioriterede vores tasks med sm indflydelse.
