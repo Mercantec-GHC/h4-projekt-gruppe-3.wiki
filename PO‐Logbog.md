@@ -71,3 +71,6 @@
 
 02-08-24 - Kasper K
   - Holdte scrum måde og fik prioriterede vores tasks med sm indflydelse.
+
+03-08-24 - Kasper K
+  - intet interessant her.
