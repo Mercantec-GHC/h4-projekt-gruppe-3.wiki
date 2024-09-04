@@ -67,3 +67,9 @@ and will start with 1 user type that have access to both planing and atending
     - De har arbejdede med at implementere oprettelse af events, og planen for næste uge er at de vil forsætte med fokus på events.
     - De har planer om næste uge at vise appen hvor at login, register, samt events hænger sammen.
     - En af hoved punkterne for næste uges arbejde er at kunne uploade billeder til events.
+
+02-09-24 - Jonas J
+  - intet KC relateret
+
+03-09-24 - Jonas J
+  - intet KC relateret
