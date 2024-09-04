@@ -91,3 +91,9 @@
     * Discussed what the plan for this week is.
     * Discussed tasks to remove any uncertainties for the tasks planned this week. 
     * Assigned tasks for today.
+
+03-09-24 - Kasper R.
+  * Held scrum meeting for the day.
+
+04-09-24 - Kasper R.
+  * Held scrum meeting for the day.
