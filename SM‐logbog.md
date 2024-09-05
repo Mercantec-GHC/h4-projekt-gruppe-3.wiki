@@ -97,3 +97,6 @@
 
 04-09-24 - Kasper R.
   * Held scrum meeting for the day.
+
+05-09-24 - Kasper R.
+  * Held scrum meeting for the day.
