@@ -73,3 +73,9 @@ and will start with 1 user type that have access to both planing and atending
 
 03-09-24 - Jonas J
   - intet KC relateret
+
+04-09-24 - Jonas J
+  - intet KC relateret
+
+05-09-24 - Jonas J
+  - intet KC relateret
