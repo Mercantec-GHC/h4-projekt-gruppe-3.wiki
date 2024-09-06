@@ -79,3 +79,18 @@ and will start with 1 user type that have access to both planing and atending
 
 05-09-24 - Jonas J
   - intet KC relateret
+
+06-09-24 - Jonas J
+  - Had a meeting with devs:
+    - de startede med at fremvise hvad de havde lavet:
+      - login. 
+      - event list.
+      - create event.
+    - deres planer for næste uge: 
+      - tildmælding af event.
+      - billede til event.
+      - egen event liste(tildmældte/oprættet)
+      - få oprettet forskælden på private/public events.
+    - kommentare til dem
+      - lav event type til en dropdown på create task
+      - billede skal have sing egen boks (fx. som et banner)
