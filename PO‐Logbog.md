@@ -81,3 +81,6 @@
 05-08-24 - Kasper K
   - Intet interessant for en projekt owner.
  
+06-08-24 - Kasper K
+  - Holdte ugelige møde med kunden
+    - De vil gerne flere logo/navn på deres firma i appen.
