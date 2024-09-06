@@ -73,4 +73,11 @@
   - Holdte scrum måde og fik prioriterede vores tasks med sm indflydelse.
 
 03-08-24 - Kasper K
-  - intet interessant her.
+  - Intet interessant her.
+
+04-08-24 - Kasper K
+  - Intet interessant for en projekt owner.
+
+05-08-24 - Kasper K
+  - Intet interessant for en projekt owner.
+ 
