@@ -100,3 +100,19 @@
 
 05-09-24 - Kasper R.
   * Held scrum meeting for the day.
+
+06-09-24 - Kasper R.
+  * Held scrum retrospective meeting for this sprint:
+
+  * What went well:
+    - Vi har nået en stor del af de tasks vi havde planlagt for ugen.
+    - Vi har haft god kommunikation i gruppen, til planlægning af møder, samt løse problemer der er opsået i opgaverne.
+    - Vi har været gode til at hjælpe hinanden og løse problemerne som de er opstået.
+
+  * What didn't go well:
+    - Der har opstået en par side spor som gjorde at vi ikke har kunne løse alle opgaverne for dette sprint.
+    - Vi har ikke været så gode til at priotere at kigge på prs, så de har ofte lagt i mere end en dag.
+
+  * What to change for next week:
+    - Blive bedre til at kigge på prs, så de bliver lukket hurtigere.
+    - Blive bedre til at lave tasks på side spors opgaver, så vi nemmere kan priotere arbejds tid på tasks.
