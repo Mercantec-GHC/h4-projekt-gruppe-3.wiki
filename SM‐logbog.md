@@ -116,3 +116,9 @@
   * What to change for next week:
     - Blive bedre til at kigge på prs, så de bliver lukket hurtigere.
     - Blive bedre til at lave tasks på side spors opgaver, så vi nemmere kan priotere arbejds tid på tasks.
+
+09-09-24 - Jonas J.
+  * Holdte daily scrum.
+
+10-09-24 - Jonas J.
+  * Holdte daily scrum.
