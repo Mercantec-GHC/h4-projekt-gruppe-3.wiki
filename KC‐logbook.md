@@ -94,3 +94,6 @@ and will start with 1 user type that have access to both planing and atending
     - kommentare til dem
       - lav event type til en dropdown på create task
       - billede skal have sing egen boks (fx. som et banner)
+
+09-09-24 til 12-09-24 - Kasper K
+  - intet KC relateret
