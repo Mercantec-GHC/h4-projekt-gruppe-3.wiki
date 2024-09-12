@@ -84,3 +84,15 @@
 06-08-24 - Kasper K
   - Holdte ugelige møde med kunden
     - De vil gerne flere logo/navn på deres firma i appen.
+
+09-08-24 - Kasper R.
+  - Prioritized tasks for this sprint.
+
+10-08-24 - Kasper R.
+  - Nothing PO relevant.
+
+11-08-24 - Kasper R.
+  - Nothing PO relevant.
+
+12-08-24 - Kasper R.
+  - Helped planning tasks for today and the remaining days.
