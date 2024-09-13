@@ -97,3 +97,13 @@ and will start with 1 user type that have access to both planing and atending
 
 09-09-24 til 12-09-24 - Kasper K
   - intet KC relateret
+
+13-09-24 - Kasper K
+  - De havde ikke mange de kunne vise:
+    - De viste desværre kun at de kunne register.
+    - De snakkede om hvad deres planner var:
+      - Profile billede i navigation baren.
+      - Søge knap i navigation baren.
+      - Favite kommer i nice to have.
+    - De kunne ikke logge ind deres app.
+  - Vi aftalte at holde et møde på mandag den 16-09 for at se at de kan logge ind.
