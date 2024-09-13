@@ -122,3 +122,19 @@
 
 10-09-24 - Jonas J.
   * Holdte daily scrum.
+
+11-09-24 - Jonas J.
+  * Holdte daily scrum.
+
+12-09-24 - Jonas J.
+  * Holdte daily scrum.
+
+13-09-24 - Jonas J.
+  * Held scrum retrospective meeting for this sprint:
+
+  * What went well:
+    - effectiv til at få pr merged.
+    - god kommunikation.
+
+  * What didn't go well:
+    - vi nåede ikke at blive færdige med alle planlagte tasks. (over hele forløbet)
