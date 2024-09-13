@@ -96,3 +96,9 @@
 
 12-08-24 - Kasper R.
   - Helped planning tasks for today and the remaining days.
+
+13-08-24 - Kasper R.
+  - Holdt møde med ChoreCash:
+    - Startede med at gennemgå denne uges sprint og snakkede om hvad vi havde nået i dette sprint.
+    - Viste appens forskellige features som var blevet ændret i løbet af sprintet.
+    - Kunden kommenteret på at logoets hvide baggrund godt kunne ændres til en transparent baggrund.
